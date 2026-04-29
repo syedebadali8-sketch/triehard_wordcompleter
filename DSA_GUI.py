@@ -1,9 +1,3 @@
-"""
-Auto Word Complete Project using Trie data structure
-
-DSA PROJECT
-By: Muhammad Hadi, Syed Ebad, Eishal Keshwani
-"""
 import customtkinter as ctk
 from main import trie, insert, words
 from DSA_FEATURES import (
@@ -37,7 +31,6 @@ ignore_render = False
 
 textbox = ctk.CTkTextbox(app, height=120)
 textbox.pack(padx=20, pady=10, fill="x")
-
 
 # ---------------- STATUS MESSAGE ---------------- #
 
